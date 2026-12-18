@@ -1,0 +1,13 @@
+sale_id,process_number,sale_date,origin_country,destination_country,customer,product_category,quantity,unit_value_usd,freight_usd,status,updated_at
+V0057,IMP-2026-057,2026-12-16,China,Brasil,Atlas Componentes,Eletrônicos,120,185.5,420.0,COMPLETED,2026-12-16 09:15:00
+V0058,IMP-2026-058,2026-12-16,Alemanha,Argentina,Río Plata Industrial,Máquinas,8,12500.0,980.0,IN_PROGRESS,2026-12-16 09:42:00
+V0059,IMP-2026-059,2026-12-16,Brasil,Chile,Andes Textil,Têxteis,450,32.75,310.0,COMPLETED,2026-12-16 10:05:00
+V0060,IMP-2026-060,2026-12-16,Estados Unidos,Brasil,Global Parts,Autopeças,75,240.0,650.0,IN_PROGRESS,2026-12-16 10:28:00
+V0061,IMP-2026-061,2026-12-16,México,Chile,Comercial del Pacífico,Alimentos,900,14.2,275.0,COMPLETED,2026-12-16 11:03:00
+V0062,IMP-2026-062,2026-12-16,China,Argentina,Sur Equipamientos,Máquinas,14,8900.0,1120.0,CANCELLED,2026-12-16 11:37:00
+V0063,IMP-2026-063,2026-12-16,Itália,Brasil,Nova Linha Design,Têxteis,160,48.9,530.0,COMPLETED,2026-12-16 12:10:00
+V0064,IMP-2026-064,2026-12-16,Japão,México,TecnoMercado MX,Eletrônicos,35,610.0,740.0,IN_PROGRESS,2026-12-16 13:22:00
+V0065,IMP-2026-065,2026-12-16,Brasil,Alemanha,Alimentos Sul,Alimentos,520,9.8,390.0,COMPLETED,2026-12-16 14:04:00
+V0066,IMP-2026-066,2026-12-16,Coreia do Sul,Brasil,Oriente Parts,Autopeças,-12,155.0,460.0,COMPLETED,2026-12-16 14:31:00
+V0067,IMP-2026-067,2026-12-16,França,Chile,,Máquinas,6,7400.0,820.0,IN_PROGRESS,2026-12-16 15:02:00
+V0068,IMP-2026-068,2026-12-16,Estados Unidos,Argentina,Global Parts,Eletrônicos,42,325.0,510.0,PENDING,2026-12-16 15:40:00
